@@ -1,0 +1,47 @@
+*{
+  font-family: 'Cambria, Cochin, Georgia, Times,';
+  margin: 0;
+  padding: 0;
+}
+
+h1{
+  font-size: 35pt;
+  margin: 0px;
+}
+
+.container{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  padding-top: 200px;
+  align-items: center;
+  background-color: rgb(232, 230, 230);
+}
+
+.button-container{
+  display: flex;
+}
+
+button{
+  margin: 15px 10px;
+  padding: 5px 10px;
+  font-size: 12pt;
+  background-color: rgb(131, 131, 121);
+  border-style: none;
+  border-radius: 15px;
+  color: rgb(232, 230, 230);
+  width: 100px;
+  height: 30px;
+  
+}
+
+button:hover{
+  cursor: pointer;
+  background-color: rgb(146, 146, 135); ;
+
+}
+
+.created-color{
+  font-size: 15pt;
+}
